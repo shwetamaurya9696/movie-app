@@ -1,0 +1,119 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #0e0e0e;
+  color: white;
+  margin: 0;
+}
+
+.movie-app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  background: linear-gradient(45deg, #ff4747, #ffbd59);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.search-bar input {
+  width: 55%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  font-size: 18px;
+}
+
+.search-bar button {
+  padding: 14px 22px;
+  border: none;
+  font-size: 18px;
+  border-radius: 12px;
+  background: #ff4747;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-bar button:hover {
+  background: #d93636;
+  transform: scale(1.05);
+}
+
+.info,
+.error,
+.tip {
+  font-size: 17px;
+  margin-top: 15px;
+  opacity: 0.85;
+}
+
+.error {
+  color: #ff3c3c;
+}
+
+/********* Movie Card Grid *********/
+.movies-grid {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.movie-card {
+  background: #1a1a1a;
+  border-radius: 14px;
+  padding: 14px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.movie-card:hover {
+  transform: scale(1.06);
+  background: #222;
+}
+
+.poster-wrapper img {
+  width: 100%;
+  height: 310px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.movie-info {
+  margin-top: 12px;
+}
+
+.movie-info h3 {
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+.movie-info p {
+  opacity: 0.7;
+  font-size: 15px;
+}
+
+.tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 6px 12px;
+  background: #ffbd59;
+  border-radius: 8px;
+  color: #000;
+  font-size: 14px;
+  font-weight: 600;
+}
